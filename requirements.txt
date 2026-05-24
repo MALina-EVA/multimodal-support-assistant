@@ -1,5 +1,0 @@
-openai
-tenacity
-redis
-loguru
-python-dotenv
